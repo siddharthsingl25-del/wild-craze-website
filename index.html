@@ -3,11 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Wild Craze — Quality without compromise. Handcrafted lifestyle goods inspired by the wild." />
-  <title>Wild Craze — Quality Without Compromise</title>
+  <meta name="description" content="Wild Craze — Premium luggage and travel gear. Quality without compromise." />
+  <title>Wild Craze — Premium Luggage &amp; Travel Gear</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
 </head>
@@ -16,306 +17,408 @@
   <!-- ANNOUNCEMENT BAR -->
   <div class="announce">
     <div class="container announce__inner">
-      <span>Free shipping on orders over $75 — Handcrafted in small batches.</span>
+      <span>Free shipping across India · 30-day returns · Lifetime warranty on hardshell</span>
     </div>
   </div>
 
   <!-- NAVIGATION -->
   <header class="nav" id="nav">
     <div class="container nav__inner">
-      <a href="#" class="nav__logo">
-        <img src="assets/logo.svg" alt="Wild Craze" />
+      <a href="#" class="nav__logo" aria-label="Wild Craze home">
+        <img src="assets/logo.svg" alt="" />
         <span class="nav__brand">Wildcraze</span>
       </a>
 
       <nav class="nav__links" id="navLinks">
-        <a href="#about">About</a>
-        <a href="#collection">Collection</a>
-        <a href="#story">Our Story</a>
-        <a href="#testimonials">Reviews</a>
+        <a href="#" class="is-active">Home</a>
+        <a href="#shop">Shop by Sets</a>
+        <a href="#rare-travel">Rare Travel</a>
+        <a href="#corporate">Corporate Gifting</a>
+        <a href="#about">About Us</a>
         <a href="#contact">Contact</a>
       </nav>
 
       <div class="nav__actions">
-        <a href="#contact" class="btn btn--primary">Shop Now</a>
+        <form class="search" role="search" onsubmit="event.preventDefault();">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          <input type="search" placeholder="Search trolleys, sets..." aria-label="Search" />
+        </form>
+
+        <button class="iconbtn" aria-label="Search" id="searchToggle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        </button>
+
+        <button class="iconbtn" aria-label="Account">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+        </button>
+
+        <button class="iconbtn iconbtn--cart" aria-label="Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 4h2l2.6 13.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 8H6"/><circle cx="9" cy="21" r="1.5"/><circle cx="18" cy="21" r="1.5"/></svg>
+          <span class="iconbtn__badge">0</span>
+        </button>
+
+        <a href="#" class="btn btn--dark btn--sm">Login / Sign up</a>
+
         <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation">
           <span></span><span></span><span></span>
         </button>
       </div>
     </div>
+
+    <!-- mobile search row -->
+    <div class="nav__search-mobile">
+      <div class="container">
+        <form class="search search--mobile" role="search" onsubmit="event.preventDefault();">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          <input type="search" placeholder="Search trolleys, sets..." aria-label="Search" />
+        </form>
+      </div>
+    </div>
   </header>
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero__bg"></div>
-    <div class="container hero__inner">
-      <div class="hero__content">
-        <p class="eyebrow">Inspired by the wild</p>
-        <h1 class="hero__title">
-          Quality Without<br/>
-          <span class="script">Compromise</span>
-        </h1>
-        <p class="hero__lead">
-          Wild Craze brings together handcrafted goods, rugged design, and
-          natural materials — built for those who live boldly and value
-          things made to last.
-        </p>
-        <div class="hero__ctas">
-          <a href="#collection" class="btn btn--primary">Explore Collection</a>
-          <a href="#story" class="btn btn--ghost">Our Story →</a>
+  <!-- HERO CAROUSEL -->
+  <section class="hero" aria-label="Featured collections">
+    <div class="carousel" id="carousel">
+      <div class="carousel__track" id="carouselTrack">
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1565026057447-bc90a3dceb87?auto=format&fit=crop&w=1800&q=70" alt="" />
+          <div class="slide__content container">
+            <p class="eyebrow eyebrow--light">New Season Drop</p>
+            <h1>Travel Bold.<br/>Travel Wild.</h1>
+            <p class="slide__lead">Premium hardshell trolleys built for the long haul. Engineered in India.</p>
+            <a href="#shop" class="btn btn--light">Shop Collection →</a>
+          </div>
         </div>
 
-        <div class="hero__stats">
-          <div><strong>10k+</strong><span>Happy customers</span></div>
-          <div><strong>120+</strong><span>Handcrafted pieces</span></div>
-          <div><strong>4.9★</strong><span>Average rating</span></div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1553531384-cc64ac80f931?auto=format&fit=crop&w=1800&q=70" alt="" />
+          <div class="slide__content container">
+            <p class="eyebrow eyebrow--light">The Rare Travel Series</p>
+            <h1>Built for the<br/>Frequent Flyer.</h1>
+            <p class="slide__lead">Aerospace-grade polycarbonate. TSA-approved locks. Silent spinner wheels.</p>
+            <a href="#rare-travel" class="btn btn--light">Discover Rare →</a>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1581553680321-4fffae59fccd?auto=format&fit=crop&w=1800&q=70" alt="" />
+          <div class="slide__content container">
+            <p class="eyebrow eyebrow--light">Family Size · Limited Stock</p>
+            <h1>Pack the<br/>Whole Family.</h1>
+            <p class="slide__lead">Sets of 3 from ₹6,999. Cabin, medium &amp; check-in — colour matched.</p>
+            <a href="#shop" class="btn btn--light">Shop Sets →</a>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1800&q=70" alt="" />
+          <div class="slide__content container">
+            <p class="eyebrow eyebrow--light">Super Saver</p>
+            <h1>Up to 70% Off.<br/>This Week Only.</h1>
+            <p class="slide__lead">Refresh your travel kit without breaking the bank.</p>
+            <a href="#shop" class="btn btn--light">Shop Deals →</a>
+          </div>
         </div>
       </div>
 
-      <div class="hero__art">
-        <div class="hero__circle">
-          <img src="assets/logo.svg" alt="Wild Craze logo" />
-        </div>
-        <div class="hero__badge">
-          <span>EST.</span>
-          <strong>2024</strong>
-        </div>
-      </div>
+      <button class="carousel__arrow carousel__arrow--prev" aria-label="Previous slide" id="prevSlide">‹</button>
+      <button class="carousel__arrow carousel__arrow--next" aria-label="Next slide" id="nextSlide">›</button>
+
+      <div class="carousel__dots" id="carouselDots"></div>
     </div>
   </section>
 
-  <!-- LOGO STRIP -->
-  <section class="strip">
-    <div class="container strip__inner">
-      <span>As featured in</span>
-      <div class="strip__logos">
-        <div>FIELD &amp; FOREST</div>
-        <div>RUGGED CO.</div>
-        <div>MAKERS DAILY</div>
-        <div>OUTDOOR LIFE</div>
-        <div>HEARTH MAG</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT / FEATURES -->
-  <section class="features section" id="about">
+  <!-- SHOP NOW CATEGORIES -->
+  <section class="shopnow section" id="shop">
     <div class="container">
-      <div class="section__head">
-        <p class="eyebrow">Why Wild Craze</p>
-        <h2>Made with intention.<br/>Crafted to endure.</h2>
-        <p class="section__lead">
-          Every piece is shaped by hand, sourced from natural materials, and
-          tested in the places it's meant to live — in the wild.
-        </p>
+      <div class="section__head section__head--center">
+        <p class="eyebrow">Shop Now</p>
+        <h2>Find your perfect travel companion.</h2>
       </div>
 
-      <div class="features__grid">
-        <article class="feature">
-          <div class="feature__icon" style="--c:var(--teal)">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L4 7l8 5 8-5-8-5z"/><path d="M4 12l8 5 8-5"/><path d="M4 17l8 5 8-5"/></svg>
+      <div class="shopnow__grid">
+        <a href="#rare-travel" class="shopcard">
+          <div class="shopcard__media">
+            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=70" alt="Rare Travel" loading="lazy" />
           </div>
-          <h3>Natural Materials</h3>
-          <p>Responsibly sourced wood, leather, and fabrics that age beautifully and tell their own story.</p>
-        </article>
+          <div class="shopcard__body">
+            <h3>Rare Travel</h3>
+            <p>Premium hardshell · Frequent flyer</p>
+            <span class="shopcard__cta">Shop Now →</span>
+          </div>
+        </a>
 
-        <article class="feature">
-          <div class="feature__icon" style="--c:var(--mustard)">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/><circle cx="12" cy="12" r="9"/></svg>
+        <a href="#shop" class="shopcard">
+          <div class="shopcard__media">
+            <img src="https://images.unsplash.com/photo-1576568303814-c557f386a59c?auto=format&fit=crop&w=900&q=70" alt="Wild Craze Specials" loading="lazy" />
           </div>
-          <h3>Handcrafted</h3>
-          <p>Small-batch production by skilled makers — no two pieces are exactly alike.</p>
-        </article>
+          <div class="shopcard__body">
+            <h3>Wild Craze Specials</h3>
+            <p>Signature collection · Limited run</p>
+            <span class="shopcard__cta">Shop Now →</span>
+          </div>
+        </a>
 
-        <article class="feature">
-          <div class="feature__icon" style="--c:var(--rose)">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+        <a href="#shop" class="shopcard">
+          <div class="shopcard__media">
+            <img src="https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=900&q=70" alt="Super Saver" loading="lazy" />
           </div>
-          <h3>Built to Last</h3>
-          <p>Reinforced stitching, solid hardware, and tested designs. Made once, made right.</p>
-        </article>
+          <div class="shopcard__body">
+            <h3>Super Saver</h3>
+            <p>Up to 70% off · This week only</p>
+            <span class="shopcard__cta">Shop Now →</span>
+          </div>
+        </a>
 
-        <article class="feature">
-          <div class="feature__icon" style="--c:var(--sage)">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <a href="#shop" class="shopcard">
+          <div class="shopcard__media">
+            <img src="https://images.unsplash.com/photo-1602002418082-a4443e081dd1?auto=format&fit=crop&w=900&q=70" alt="Family Size" loading="lazy" />
           </div>
-          <h3>Local &amp; Ethical</h3>
-          <p>Fair wages, transparent sourcing, and partnerships with local craftspeople we know by name.</p>
-        </article>
+          <div class="shopcard__body">
+            <h3>Family Size</h3>
+            <p>Sets of 3 · Colour matched</p>
+            <span class="shopcard__cta">Shop Now →</span>
+          </div>
+        </a>
       </div>
     </div>
   </section>
 
-  <!-- COLLECTION -->
-  <section class="collection section" id="collection">
+  <!-- VIDEO SECTION -->
+  <section class="videos section section--light" id="rare-travel">
     <div class="container">
       <div class="section__head section__head--row">
         <div>
-          <p class="eyebrow">The collection</p>
-          <h2>Pieces with a wild soul.</h2>
+          <p class="eyebrow">Featured Stories</p>
+          <h2>Wild Craze in motion.</h2>
         </div>
-        <a href="#contact" class="btn btn--ghost">View all →</a>
+        <div class="videos__nav">
+          <button class="iconbtn iconbtn--dark" aria-label="Previous" id="videoPrev">‹</button>
+          <button class="iconbtn iconbtn--dark" aria-label="Next" id="videoNext">›</button>
+        </div>
       </div>
 
-      <div class="collection__grid">
-        <article class="card card--tall" style="--bg:#7a9aa7">
-          <div class="card__body">
-            <span class="card__tag">Bestseller</span>
-            <h3>The Mountain Throw</h3>
-            <p>Heavyweight hand-loomed blanket in earth tones.</p>
-            <div class="card__foot"><span>$148</span><a href="#contact">Shop →</a></div>
+      <div class="videos__track" id="videoTrack">
+        <article class="vcard">
+          <div class="vcard__media">
+            <img src="https://images.unsplash.com/photo-1452960962994-acf4fd70b632?auto=format&fit=crop&w=600&q=70" alt="" loading="lazy" />
+            <button class="vcard__mute" aria-label="Unmute">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3z"/><path d="M16.5 12L20 8.5l-1.4-1.4L15 10.6 11.4 7 10 8.4l3.6 3.6L10 15.6 11.4 17l3.6-3.6 3.6 3.6L20 15.5z"/></svg>
+            </button>
+            <div class="vcard__overlay"></div>
+            <div class="vcard__brand">RARE TRAVEL</div>
+          </div>
+          <div class="vcard__foot">
+            <img class="vcard__thumb" src="https://images.unsplash.com/photo-1565026057447-bc90a3dceb87?auto=format&fit=crop&w=120&q=60" alt="" loading="lazy" />
+            <div>
+              <h4>Wildcraze Voyager Cabin</h4>
+              <p><strong>₹4,299</strong> <s>₹9,999</s></p>
+            </div>
           </div>
         </article>
 
-        <article class="card" style="--bg:#d49b6e">
-          <div class="card__body">
-            <span class="card__tag">New</span>
-            <h3>Antler Leather Wallet</h3>
-            <p>Hand-stitched full-grain leather.</p>
-            <div class="card__foot"><span>$64</span><a href="#contact">Shop →</a></div>
+        <article class="vcard">
+          <div class="vcard__media">
+            <img src="https://images.unsplash.com/photo-1581553680321-4fffae59fccd?auto=format&fit=crop&w=600&q=70" alt="" loading="lazy" />
+            <button class="vcard__mute" aria-label="Unmute">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3z"/><path d="M16.5 12L20 8.5l-1.4-1.4L15 10.6 11.4 7 10 8.4l3.6 3.6L10 15.6 11.4 17l3.6-3.6 3.6 3.6L20 15.5z"/></svg>
+            </button>
+            <div class="vcard__overlay"></div>
+            <div class="vcard__brand">WILDCRAZE SPECIALS</div>
+          </div>
+          <div class="vcard__foot">
+            <img class="vcard__thumb" src="https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=120&q=60" alt="" loading="lazy" />
+            <div>
+              <h4>Antler Hardshell Medium</h4>
+              <p><strong>₹5,999</strong> <s>₹12,999</s></p>
+            </div>
           </div>
         </article>
 
-        <article class="card" style="--bg:#b97c75">
-          <div class="card__body">
-            <h3>Wildflower Candle</h3>
-            <p>Soy wax, hand-poured. Notes of cedar &amp; sage.</p>
-            <div class="card__foot"><span>$32</span><a href="#contact">Shop →</a></div>
+        <article class="vcard">
+          <div class="vcard__media">
+            <img src="https://images.unsplash.com/photo-1473625247510-8ceb1760943f?auto=format&fit=crop&w=600&q=70" alt="" loading="lazy" />
+            <button class="vcard__mute" aria-label="Unmute">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3z"/><path d="M16.5 12L20 8.5l-1.4-1.4L15 10.6 11.4 7 10 8.4l3.6 3.6L10 15.6 11.4 17l3.6-3.6 3.6 3.6L20 15.5z"/></svg>
+            </button>
+            <div class="vcard__overlay"></div>
+            <div class="vcard__brand">SUPER SAVER</div>
+          </div>
+          <div class="vcard__foot">
+            <img class="vcard__thumb" src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=120&q=60" alt="" loading="lazy" />
+            <div>
+              <h4>Trailblazer Duffel 40L</h4>
+              <p><strong>₹1,899</strong> <s>₹4,999</s></p>
+            </div>
           </div>
         </article>
 
-        <article class="card" style="--bg:#7b8a5a">
-          <div class="card__body">
-            <h3>Ridge Ceramic Mug</h3>
-            <p>Wheel-thrown stoneware, matte glaze.</p>
-            <div class="card__foot"><span>$28</span><a href="#contact">Shop →</a></div>
+        <article class="vcard">
+          <div class="vcard__media">
+            <img src="https://images.unsplash.com/photo-1602002418082-a4443e081dd1?auto=format&fit=crop&w=600&q=70" alt="" loading="lazy" />
+            <button class="vcard__mute" aria-label="Unmute">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3z"/><path d="M16.5 12L20 8.5l-1.4-1.4L15 10.6 11.4 7 10 8.4l3.6 3.6L10 15.6 11.4 17l3.6-3.6 3.6 3.6L20 15.5z"/></svg>
+            </button>
+            <div class="vcard__overlay"></div>
+            <div class="vcard__brand">FAMILY SIZE</div>
           </div>
-        </article>
-
-        <article class="card card--wide" style="--bg:#c69b66">
-          <div class="card__body">
-            <span class="card__tag">Limited</span>
-            <h3>Heritage Canvas Tote</h3>
-            <p>Waxed canvas with vegetable-tanned leather straps. Made for the long haul.</p>
-            <div class="card__foot"><span>$96</span><a href="#contact">Shop →</a></div>
+          <div class="vcard__foot">
+            <img class="vcard__thumb" src="https://images.unsplash.com/photo-1576568303814-c557f386a59c?auto=format&fit=crop&w=120&q=60" alt="" loading="lazy" />
+            <div>
+              <h4>Heritage Family Set of 3</h4>
+              <p><strong>₹6,999</strong> <s>₹17,999</s></p>
+            </div>
           </div>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- STORY -->
-  <section class="story section" id="story">
-    <div class="container story__inner">
-      <div class="story__art">
-        <div class="story__circle"></div>
-        <div class="story__logo">
-          <img src="assets/logo.svg" alt="Wild Craze" />
-        </div>
-      </div>
-      <div class="story__content">
-        <p class="eyebrow">Our story</p>
-        <h2>Born from the trails, raised in the workshop.</h2>
-        <p>
-          Wild Craze began with a simple idea: the things we live with every
-          day should be made with the same care as the places we love most.
-          Our makers spend just as much time outside as they do at the bench,
-          and it shows in every piece they shape.
-        </p>
-        <p>
-          From the antler-marked hills on our logo to the textures of the
-          fabric in your hands, everything we make is a small love letter to
-          the wild — and to the people who make it home.
-        </p>
-        <a href="#contact" class="btn btn--primary">Meet the Makers</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- TESTIMONIALS -->
-  <section class="testimonials section" id="testimonials">
+  <!-- BEST SELLERS -->
+  <section class="bestsellers section" id="bestsellers">
     <div class="container">
-      <div class="section__head">
-        <p class="eyebrow">Loved by our community</p>
-        <h2>Words from the wild.</h2>
+      <div class="section__head section__head--center">
+        <p class="eyebrow">Customer Favourites</p>
+        <h2>Best Sellers</h2>
+        <p class="section__lead">The pieces our customers can't stop talking about.</p>
       </div>
 
-      <div class="testimonials__grid">
-        <figure class="quote">
-          <div class="stars">★★★★★</div>
-          <blockquote>
-            "The throw blanket is hands-down the best I've ever owned.
-            It's heavy, beautifully textured, and gets better with every wash."
-          </blockquote>
-          <figcaption>— Hannah K., Colorado</figcaption>
-        </figure>
+      <div class="bestsellers__grid">
+        <article class="product">
+          <div class="product__media">
+            <span class="product__tag">Bestseller</span>
+            <img src="https://images.unsplash.com/photo-1565026057447-bc90a3dceb87?auto=format&fit=crop&w=700&q=70" alt="Voyager Cabin" loading="lazy" />
+          </div>
+          <h4>Voyager Cabin Trolley 55cm</h4>
+          <div class="product__rating">★★★★★ <span>(2,431)</span></div>
+          <p class="product__price"><strong>₹4,299</strong> <s>₹9,999</s> <em>57% off</em></p>
+          <button class="btn btn--dark btn--block">Add to Cart</button>
+        </article>
 
-        <figure class="quote">
-          <div class="stars">★★★★★</div>
-          <blockquote>
-            "You can feel the craftsmanship the moment you open the box.
-            Wild Craze is now my go-to for gifts."
-          </blockquote>
-          <figcaption>— Marcus D., Oregon</figcaption>
-        </figure>
+        <article class="product">
+          <div class="product__media">
+            <span class="product__tag product__tag--new">New</span>
+            <img src="https://images.unsplash.com/photo-1581553680321-4fffae59fccd?auto=format&fit=crop&w=700&q=70" alt="Antler Hardshell" loading="lazy" />
+          </div>
+          <h4>Antler Hardshell Medium 65cm</h4>
+          <div class="product__rating">★★★★★ <span>(1,108)</span></div>
+          <p class="product__price"><strong>₹5,999</strong> <s>₹12,999</s> <em>54% off</em></p>
+          <button class="btn btn--dark btn--block">Add to Cart</button>
+        </article>
 
-        <figure class="quote">
-          <div class="stars">★★★★★</div>
-          <blockquote>
-            "Quality without compromise isn't just a tagline. Two years of
-            daily use and my tote still looks brand new."
-          </blockquote>
-          <figcaption>— Priya S., Montana</figcaption>
-        </figure>
+        <article class="product">
+          <div class="product__media">
+            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=700&q=70" alt="Rare Tony" loading="lazy" />
+          </div>
+          <h4>Rare Tony Check-in 75cm</h4>
+          <div class="product__rating">★★★★★ <span>(842)</span></div>
+          <p class="product__price"><strong>₹6,799</strong> <s>₹14,999</s> <em>55% off</em></p>
+          <button class="btn btn--dark btn--block">Add to Cart</button>
+        </article>
+
+        <article class="product">
+          <div class="product__media">
+            <span class="product__tag product__tag--hot">Hot</span>
+            <img src="https://images.unsplash.com/photo-1602002418082-a4443e081dd1?auto=format&fit=crop&w=700&q=70" alt="Family Set" loading="lazy" />
+          </div>
+          <h4>Heritage Family Set of 3</h4>
+          <div class="product__rating">★★★★★ <span>(3,219)</span></div>
+          <p class="product__price"><strong>₹6,999</strong> <s>₹17,999</s> <em>61% off</em></p>
+          <button class="btn btn--dark btn--block">Add to Cart</button>
+        </article>
+
+        <article class="product">
+          <div class="product__media">
+            <img src="https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=700&q=70" alt="Gallardo" loading="lazy" />
+          </div>
+          <h4>Gallardo Hard Trolley 65cm</h4>
+          <div class="product__rating">★★★★★ <span>(596)</span></div>
+          <p class="product__price"><strong>₹5,499</strong> <s>₹11,999</s> <em>54% off</em></p>
+          <button class="btn btn--dark btn--block">Add to Cart</button>
+        </article>
+
+        <article class="product">
+          <div class="product__media">
+            <span class="product__tag">Bestseller</span>
+            <img src="https://images.unsplash.com/photo-1473625247510-8ceb1760943f?auto=format&fit=crop&w=700&q=70" alt="Trailblazer" loading="lazy" />
+          </div>
+          <h4>Trailblazer Duffel 40L</h4>
+          <div class="product__rating">★★★★★ <span>(1,750)</span></div>
+          <p class="product__price"><strong>₹1,899</strong> <s>₹4,999</s> <em>62% off</em></p>
+          <button class="btn btn--dark btn--block">Add to Cart</button>
+        </article>
+
+        <article class="product">
+          <div class="product__media">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=700&q=70" alt="Summit Backpack" loading="lazy" />
+          </div>
+          <h4>Summit Laptop Backpack 25L</h4>
+          <div class="product__rating">★★★★☆ <span>(412)</span></div>
+          <p class="product__price"><strong>₹1,299</strong> <s>₹3,499</s> <em>63% off</em></p>
+          <button class="btn btn--dark btn--block">Add to Cart</button>
+        </article>
+
+        <article class="product">
+          <div class="product__media">
+            <span class="product__tag product__tag--new">New</span>
+            <img src="https://images.unsplash.com/photo-1576568303814-c557f386a59c?auto=format&fit=crop&w=700&q=70" alt="Nomad Tote" loading="lazy" />
+          </div>
+          <h4>Nomad Weekend Tote 30L</h4>
+          <div class="product__rating">★★★★★ <span>(287)</span></div>
+          <p class="product__price"><strong>₹999</strong> <s>₹2,999</s> <em>67% off</em></p>
+          <button class="btn btn--dark btn--block">Add to Cart</button>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- CTA / NEWSLETTER -->
-  <section class="cta section" id="contact">
-    <div class="container cta__inner">
-      <div>
-        <p class="eyebrow eyebrow--light">Join the herd</p>
-        <h2>Stay wild. Get 10% off.</h2>
-        <p>Sign up for early access to drops, maker stories, and seasonal field notes.</p>
-      </div>
-      <form class="cta__form" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Thanks!';">
-        <input type="email" required placeholder="you@wildmail.com" aria-label="Email address" />
-        <button type="submit" class="btn btn--primary">Subscribe</button>
-      </form>
+  <!-- TRUST STRIP -->
+  <section class="trust">
+    <div class="container trust__inner">
+      <div><strong>Free Shipping</strong><span>On all orders</span></div>
+      <div><strong>30-Day Returns</strong><span>Hassle-free</span></div>
+      <div><strong>Lifetime Warranty</strong><span>On hardshell</span></div>
+      <div><strong>Secure Payments</strong><span>UPI · Cards · COD</span></div>
     </div>
   </section>
 
   <!-- FOOTER -->
-  <footer class="footer">
+  <footer class="footer" id="contact">
     <div class="container footer__inner">
       <div class="footer__brand">
         <img src="assets/logo.svg" alt="Wild Craze" />
-        <p>Quality without compromise. Handcrafted goods inspired by the wild.</p>
+        <p>Quality without compromise. Premium luggage built for the wild ones.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="3"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 8h-3v-2c0-1 1-1 1-1h2V2h-3a3 3 0 0 0-3 3v3H7v3h2v9h3v-9h2.5z"/></svg></a>
+        </div>
       </div>
 
       <div class="footer__col">
         <h4>Shop</h4>
-        <a href="#collection">New arrivals</a>
-        <a href="#collection">Bestsellers</a>
-        <a href="#collection">Home goods</a>
-        <a href="#collection">Accessories</a>
+        <a href="#shop">Shop by Sets</a>
+        <a href="#rare-travel">Rare Travel</a>
+        <a href="#shop">Wild Craze Specials</a>
+        <a href="#shop">Super Saver</a>
+        <a href="#shop">Family Size</a>
       </div>
 
       <div class="footer__col">
-        <h4>About</h4>
-        <a href="#story">Our story</a>
-        <a href="#about">Craftsmanship</a>
-        <a href="#testimonials">Reviews</a>
+        <h4>Company</h4>
+        <a href="#about">About Us</a>
+        <a href="#corporate">Corporate Gifting</a>
+        <a href="#bestsellers">Best Sellers</a>
         <a href="#contact">Contact</a>
       </div>
 
       <div class="footer__col">
-        <h4>Follow</h4>
-        <a href="#">Instagram</a>
-        <a href="#">Pinterest</a>
-        <a href="#">TikTok</a>
-        <a href="#">YouTube</a>
+        <h4>Support</h4>
+        <a href="#">Shipping &amp; Returns</a>
+        <a href="#">Warranty</a>
+        <a href="#">Track Order</a>
+        <a href="#">FAQ</a>
+        <a href="#">Privacy Policy</a>
       </div>
     </div>
     <div class="container footer__base">
