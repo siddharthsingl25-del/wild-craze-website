@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Wild Craze — Quality without compromise. Handcrafted lifestyle goods inspired by the wild." />
+  <title>Wild Craze — Quality Without Compromise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+</head>
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announce">
+    <div class="container announce__inner">
+      <span>Free shipping on orders over $75 — Handcrafted in small batches.</span>
+    </div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#" class="nav__logo">
+        <img src="assets/logo.svg" alt="Wild Craze" />
+        <span class="nav__brand">Wildcraze</span>
+      </a>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#collection">Collection</a>
+        <a href="#story">Our Story</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a href="#contact" class="btn btn--primary">Shop Now</a>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <p class="eyebrow">Inspired by the wild</p>
+        <h1 class="hero__title">
+          Quality Without<br/>
+          <span class="script">Compromise</span>
+        </h1>
+        <p class="hero__lead">
+          Wild Craze brings together handcrafted goods, rugged design, and
+          natural materials — built for those who live boldly and value
+          things made to last.
+        </p>
+        <div class="hero__ctas">
+          <a href="#collection" class="btn btn--primary">Explore Collection</a>
+          <a href="#story" class="btn btn--ghost">Our Story →</a>
+        </div>
+
+        <div class="hero__stats">
+          <div><strong>10k+</strong><span>Happy customers</span></div>
+          <div><strong>120+</strong><span>Handcrafted pieces</span></div>
+          <div><strong>4.9★</strong><span>Average rating</span></div>
+        </div>
+      </div>
+
+      <div class="hero__art">
+        <div class="hero__circle">
+          <img src="assets/logo.svg" alt="Wild Craze logo" />
+        </div>
+        <div class="hero__badge">
+          <span>EST.</span>
+          <strong>2024</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGO STRIP -->
+  <section class="strip">
+    <div class="container strip__inner">
+      <span>As featured in</span>
+      <div class="strip__logos">
+        <div>FIELD &amp; FOREST</div>
+        <div>RUGGED CO.</div>
+        <div>MAKERS DAILY</div>
+        <div>OUTDOOR LIFE</div>
+        <div>HEARTH MAG</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / FEATURES -->
+  <section class="features section" id="about">
+    <div class="container">
+      <div class="section__head">
+        <p class="eyebrow">Why Wild Craze</p>
+        <h2>Made with intention.<br/>Crafted to endure.</h2>
+        <p class="section__lead">
+          Every piece is shaped by hand, sourced from natural materials, and
+          tested in the places it's meant to live — in the wild.
+        </p>
+      </div>
+
+      <div class="features__grid">
+        <article class="feature">
+          <div class="feature__icon" style="--c:var(--teal)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L4 7l8 5 8-5-8-5z"/><path d="M4 12l8 5 8-5"/><path d="M4 17l8 5 8-5"/></svg>
+          </div>
+          <h3>Natural Materials</h3>
+          <p>Responsibly sourced wood, leather, and fabrics that age beautifully and tell their own story.</p>
+        </article>
+
+        <article class="feature">
+          <div class="feature__icon" style="--c:var(--mustard)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/><circle cx="12" cy="12" r="9"/></svg>
+          </div>
+          <h3>Handcrafted</h3>
+          <p>Small-batch production by skilled makers — no two pieces are exactly alike.</p>
+        </article>
+
+        <article class="feature">
+          <div class="feature__icon" style="--c:var(--rose)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+          </div>
+          <h3>Built to Last</h3>
+          <p>Reinforced stitching, solid hardware, and tested designs. Made once, made right.</p>
+        </article>
+
+        <article class="feature">
+          <div class="feature__icon" style="--c:var(--sage)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h3>Local &amp; Ethical</h3>
+          <p>Fair wages, transparent sourcing, and partnerships with local craftspeople we know by name.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLECTION -->
+  <section class="collection section" id="collection">
+    <div class="container">
+      <div class="section__head section__head--row">
+        <div>
+          <p class="eyebrow">The collection</p>
+          <h2>Pieces with a wild soul.</h2>
+        </div>
+        <a href="#contact" class="btn btn--ghost">View all →</a>
+      </div>
+
+      <div class="collection__grid">
+        <article class="card card--tall" style="--bg:#7a9aa7">
+          <div class="card__body">
+            <span class="card__tag">Bestseller</span>
+            <h3>The Mountain Throw</h3>
+            <p>Heavyweight hand-loomed blanket in earth tones.</p>
+            <div class="card__foot"><span>$148</span><a href="#contact">Shop →</a></div>
+          </div>
+        </article>
+
+        <article class="card" style="--bg:#d49b6e">
+          <div class="card__body">
+            <span class="card__tag">New</span>
+            <h3>Antler Leather Wallet</h3>
+            <p>Hand-stitched full-grain leather.</p>
+            <div class="card__foot"><span>$64</span><a href="#contact">Shop →</a></div>
+          </div>
+        </article>
+
+        <article class="card" style="--bg:#b97c75">
+          <div class="card__body">
+            <h3>Wildflower Candle</h3>
+            <p>Soy wax, hand-poured. Notes of cedar &amp; sage.</p>
+            <div class="card__foot"><span>$32</span><a href="#contact">Shop →</a></div>
+          </div>
+        </article>
+
+        <article class="card" style="--bg:#7b8a5a">
+          <div class="card__body">
+            <h3>Ridge Ceramic Mug</h3>
+            <p>Wheel-thrown stoneware, matte glaze.</p>
+            <div class="card__foot"><span>$28</span><a href="#contact">Shop →</a></div>
+          </div>
+        </article>
+
+        <article class="card card--wide" style="--bg:#c69b66">
+          <div class="card__body">
+            <span class="card__tag">Limited</span>
+            <h3>Heritage Canvas Tote</h3>
+            <p>Waxed canvas with vegetable-tanned leather straps. Made for the long haul.</p>
+            <div class="card__foot"><span>$96</span><a href="#contact">Shop →</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="story section" id="story">
+    <div class="container story__inner">
+      <div class="story__art">
+        <div class="story__circle"></div>
+        <div class="story__logo">
+          <img src="assets/logo.svg" alt="Wild Craze" />
+        </div>
+      </div>
+      <div class="story__content">
+        <p class="eyebrow">Our story</p>
+        <h2>Born from the trails, raised in the workshop.</h2>
+        <p>
+          Wild Craze began with a simple idea: the things we live with every
+          day should be made with the same care as the places we love most.
+          Our makers spend just as much time outside as they do at the bench,
+          and it shows in every piece they shape.
+        </p>
+        <p>
+          From the antler-marked hills on our logo to the textures of the
+          fabric in your hands, everything we make is a small love letter to
+          the wild — and to the people who make it home.
+        </p>
+        <a href="#contact" class="btn btn--primary">Meet the Makers</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section__head">
+        <p class="eyebrow">Loved by our community</p>
+        <h2>Words from the wild.</h2>
+      </div>
+
+      <div class="testimonials__grid">
+        <figure class="quote">
+          <div class="stars">★★★★★</div>
+          <blockquote>
+            "The throw blanket is hands-down the best I've ever owned.
+            It's heavy, beautifully textured, and gets better with every wash."
+          </blockquote>
+          <figcaption>— Hannah K., Colorado</figcaption>
+        </figure>
+
+        <figure class="quote">
+          <div class="stars">★★★★★</div>
+          <blockquote>
+            "You can feel the craftsmanship the moment you open the box.
+            Wild Craze is now my go-to for gifts."
+          </blockquote>
+          <figcaption>— Marcus D., Oregon</figcaption>
+        </figure>
+
+        <figure class="quote">
+          <div class="stars">★★★★★</div>
+          <blockquote>
+            "Quality without compromise isn't just a tagline. Two years of
+            daily use and my tote still looks brand new."
+          </blockquote>
+          <figcaption>— Priya S., Montana</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / NEWSLETTER -->
+  <section class="cta section" id="contact">
+    <div class="container cta__inner">
+      <div>
+        <p class="eyebrow eyebrow--light">Join the herd</p>
+        <h2>Stay wild. Get 10% off.</h2>
+        <p>Sign up for early access to drops, maker stories, and seasonal field notes.</p>
+      </div>
+      <form class="cta__form" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Thanks!';">
+        <input type="email" required placeholder="you@wildmail.com" aria-label="Email address" />
+        <button type="submit" class="btn btn--primary">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/logo.svg" alt="Wild Craze" />
+        <p>Quality without compromise. Handcrafted goods inspired by the wild.</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Shop</h4>
+        <a href="#collection">New arrivals</a>
+        <a href="#collection">Bestsellers</a>
+        <a href="#collection">Home goods</a>
+        <a href="#collection">Accessories</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>About</h4>
+        <a href="#story">Our story</a>
+        <a href="#about">Craftsmanship</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Follow</h4>
+        <a href="#">Instagram</a>
+        <a href="#">Pinterest</a>
+        <a href="#">TikTok</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+    <div class="container footer__base">
+      <span>© <span id="year"></span> Wild Craze. All rights reserved.</span>
+      <span>Made by hand. Built to last.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
